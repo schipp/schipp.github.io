@@ -288,39 +288,6 @@
         text-align: right;
       }
 
-      .like-overlay {
-        position: absolute;
-        top: 4px;
-        right: 0px;
-        padding: 4px 8px;
-        border-radius: 8px;
-        pointer-events: none;
-        max-width: 80%;
-        text-align: right;
-        z-index: 3;
-      }
-
-      .count {
-        display: inline-block;
-        padding: 2px 9px;
-        border-radius: 8px;
-        background: var(--overlay-bg);
-        color: var(--fg);
-        font-size: 0.78em;
-        line-height: 1.4;
-        box-shadow: 0 1px 4px var(--shadow);
-      }
-
-      .count[data-kind="stars"]::before {
-        content: "★ ";
-        color: var(--accent);
-      }
-
-      .count[data-kind="cited"]::before {
-        content: "▲ ";
-        color: var(--accent);
-      }
-
       .paper-title {
         margin: 0.25em 0 0.75em 0;
         font-weight: 500;
@@ -503,6 +470,27 @@
       <!-- Add new papers here -->
 
       <!-- Schippkus et al. 2026 -->
+      <div class="paper-card">
+        <div class="paper-image-wrapper">
+          <img
+            src="img/schippkus2026_preview.webp"
+            width="250"
+            height="250"
+            alt=""
+            class="paper-image"
+          />
+          <span class="paper-overlay"
+            >Schippkus et al.<br />EarthArXiv, 2026<br />DOI pending</span
+          >
+        </div>
+        <div class="paper-title">
+          <div class="tag">NEW</div>
+          Surface-Wave Holograms in Dense Arrays and Their Source–Structure
+          Ambiguity
+        </div>
+      </div>
+
+      <!-- Schippkus et al. 2026 -->
       <a
         href="https://doi.org/10.1029/2025JB033615"
         target="_blank"
@@ -517,9 +505,6 @@
               alt=""
               class="paper-image"
             />
-            <span class="like-overlay"
-              ><span class="count" data-kind="cited">0</span></span
-            >
             <span class="paper-overlay"
               >Schippkus et al.<br />JGR: SE, 2026</span
             >
@@ -546,9 +531,6 @@
               alt=""
               class="paper-image"
             />
-            <span class="like-overlay"
-              ><span class="count" data-kind="cited">2</span></span
-            >
             <span class="paper-overlay"
               >Rautenberg & Schippkus<br />ArXiv, 2026</span
             >
@@ -575,9 +557,6 @@
               alt=""
               class="paper-image"
             />
-            <span class="like-overlay"
-              ><span class="count" data-kind="cited">1</span></span
-            >
             <span class="paper-overlay">Klinge et al.<br />GJI, 2026</span>
           </div>
           <div class="paper-title">
@@ -601,9 +580,6 @@
               alt=""
               class="paper-image"
             />
-            <span class="like-overlay"
-              ><span class="count" data-kind="cited">2</span></span
-            >
             <span class="paper-overlay">Safarkhani et al.<br />GJI, 2025</span>
           </div>
           <div class="paper-title">
@@ -628,9 +604,6 @@
               alt=""
               class="paper-image"
             />
-            <span class="like-overlay"
-              ><span class="count" data-kind="cited">5</span></span
-            >
             <span class="paper-overlay">Klinge et al.<br />GJI, 2025</span>
           </div>
           <div class="paper-title">
@@ -655,9 +628,6 @@
               alt=""
               class="paper-image"
             />
-            <span class="like-overlay"
-              ><span class="count" data-kind="cited">98</span></span
-            >
             <span class="paper-overlay"
               >Svennevig et al.<br />Science, 2024</span
             >
@@ -685,9 +655,6 @@
               class="paper-image"
               loading="lazy"
             />
-            <span class="like-overlay"
-              ><span class="count" data-kind="cited">13</span></span
-            >
             <span class="paper-overlay">Maass et al.<br />JGR: SE, 2024</span>
           </div>
           <div class="paper-title">
@@ -713,9 +680,6 @@
               class="paper-image"
               loading="lazy"
             />
-            <span class="like-overlay"
-              ><span class="count" data-kind="cited">8</span></span
-            >
             <span class="paper-overlay"
               >Schippkus et al.<br />Seismica, 2023</span
             >
@@ -743,9 +707,6 @@
               class="paper-image"
               loading="lazy"
             />
-            <span class="like-overlay"
-              ><span class="count" data-kind="cited">12</span></span
-            >
             <span class="paper-overlay"
               >Schippkus et al.<br />Seismica, 2022</span
             >
@@ -772,9 +733,6 @@
               class="paper-image"
               loading="lazy"
             />
-            <span class="like-overlay"
-              ><span class="count" data-kind="cited">19</span></span
-            >
             <span class="paper-overlay">Schippkus et al.<br />GJI, 2022</span>
           </div>
           <div class="paper-title">
@@ -800,9 +758,6 @@
               class="paper-image"
               loading="lazy"
             />
-            <span class="like-overlay"
-              ><span class="count" data-kind="cited">33</span></span
-            >
             <span class="paper-overlay">Schippkus et al.<br />SRL, 2020</span>
           </div>
           <div class="paper-title">
@@ -828,9 +783,6 @@
               class="paper-image"
               loading="lazy"
             />
-            <span class="like-overlay"
-              ><span class="count" data-kind="cited">16</span></span
-            >
             <span class="paper-overlay">Schippkus et al.<br />GJI, 2020</span>
           </div>
           <div class="paper-title">
@@ -856,9 +808,6 @@
               class="paper-image"
               loading="lazy"
             />
-            <span class="like-overlay"
-              ><span class="count" data-kind="cited">2</span></span
-            >
             <span class="paper-overlay"
               >Schippkus et al.<br />Aus. JES, 2019</span
             >
@@ -886,9 +835,6 @@
               class="paper-image"
               loading="lazy"
             />
-            <span class="like-overlay"
-              ><span class="count" data-kind="cited">48</span></span
-            >
             <span class="paper-overlay">Schippkus et al.<br />GJI, 2018</span>
           </div>
           <div class="paper-title">
@@ -983,12 +929,60 @@
     <h2 id="open-science">
       <a href="https://github.com/schipp" target="_blank" rel="noopener">
         Open Science
-        <span class="count" data-kind="stars">149</span></a
-      >
+      </a>
     </h2>
 
     <div class="paper-grid">
       <!-- Add new repositories here -->
+
+      <!-- Holograms github -->
+      <a
+        href="https://github.com/schipp/surface_wave_holograms"
+        target="_blank"
+        rel="noopener"
+      >
+        <div class="paper-card">
+          <div class="paper-image-wrapper">
+            <img
+              src="img/schippkus2026_preview.webp"
+              width="250"
+              height="250"
+              alt=""
+              class="paper-image"
+              loading="lazy"
+            />
+            <span class="centered-overlay">Codes</span>
+          </div>
+          <div class="paper-title">
+            Accompanying repository for Schippkus et al. 2026
+          </div>
+        </div>
+      </a>
+
+      <!-- Holograms data -->
+      <a
+        href="https://doi.org/10.25592/uhhfdm.22308"
+        target="_blank"
+        rel="noopener"
+      >
+        <div class="paper-card">
+          <div class="paper-image-wrapper">
+            <img
+              src="img/schippkus2026_preview.webp"
+              width="250"
+              height="250"
+              alt=""
+              class="paper-image"
+              loading="lazy"
+            />
+            <span class="centered-overlay">Dataset</span>
+          </div>
+          <div class="paper-title">
+            Dataset: Ambient seismic noise correlations for surface-wave
+            holography in the Vienna Basin, Austria
+          </div>
+        </div>
+      </a>
 
       <!-- LLM github -->
       <a
@@ -1006,12 +1000,8 @@
               class="paper-image"
               loading="lazy"
             />
-            <span class="like-overlay"
-              ><span class="count" data-kind="stars">0</span></span
-            >
           </div>
           <div class="paper-title">
-            <div class="tag">NEW</div>
             Accompanying repository for Rautenberg & Schippkus 2026
           </div>
         </div>
@@ -1033,13 +1023,9 @@
               class="paper-image"
               loading="lazy"
             />
-            <span class="like-overlay"
-              ><span class="count" data-kind="stars">0</span></span
-            >
             <span class="centered-overlay">Codes</span>
           </div>
           <div class="paper-title">
-            <div class="tag">NEW</div>
             Accompanying repository for Schippkus et al. 2025
           </div>
         </div>
@@ -1064,7 +1050,6 @@
             <span class="centered-overlay">Dataset</span>
           </div>
           <div class="paper-title">
-            <div class="tag">NEW</div>
             Dataset: Large-N cross-correlation functions of ambient seismic
             noise recorded in the Vienna basin, Austria.
           </div>
@@ -1087,9 +1072,6 @@
               class="paper-image"
               loading="lazy"
             />
-            <span class="like-overlay"
-              ><span class="count" data-kind="stars">38</span></span
-            >
           </div>
           <div class="paper-title">
             Awesome Seismology: A curated list of awesome seismology tools and
@@ -1114,9 +1096,6 @@
               class="paper-image"
               loading="lazy"
             />
-            <span class="like-overlay"
-              ><span class="count" data-kind="stars">4</span></span
-            >
           </div>
           <div class="paper-title">
             Accompanying repository for Svennevig et al. 2024
@@ -1139,9 +1118,6 @@
               class="paper-image"
               loading="lazy"
             />
-            <span class="like-overlay"
-              ><span class="count" data-kind="stars">63</span></span
-            >
           </div>
           <div class="paper-title">Fast beamforming in Python</div>
         </div>
@@ -1162,9 +1138,6 @@
               class="paper-image"
               loading="lazy"
             />
-            <span class="like-overlay"
-              ><span class="count" data-kind="stars">3</span></span
-            >
           </div>
           <div class="paper-title">
             Accompanying repository for Schippkus et al. 2023
@@ -1187,9 +1160,6 @@
               class="paper-image"
               loading="lazy"
             />
-            <span class="like-overlay"
-              ><span class="count" data-kind="stars">9</span></span
-            >
           </div>
           <div class="paper-title">
             Numerical Matched Field Processing as in Schippkus et al. 2022
@@ -1212,9 +1182,6 @@
               class="paper-image"
               loading="lazy"
             />
-            <span class="like-overlay"
-              ><span class="count" data-kind="stars">9</span></span
-            >
           </div>
           <div class="paper-title">
             Eikonal Tomography synthetic demonstration
@@ -1237,9 +1204,6 @@
               class="paper-image"
               loading="lazy"
             />
-            <span class="like-overlay"
-              ><span class="count" data-kind="stars">9</span></span
-            >
           </div>
           <div class="paper-title">
             Azimuthal anisotropy of surface waves as in Schippkus et al. 2020
@@ -1262,9 +1226,6 @@
               class="paper-image"
               loading="lazy"
             />
-            <span class="like-overlay"
-              ><span class="count" data-kind="stars">9</span></span
-            >
           </div>
           <div class="paper-title">
             Moment tensor inversion as in Schippkus et al. 2019
